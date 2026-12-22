@@ -4,7 +4,7 @@ title: Freelance Full-Stack Developer
 organization: Bunduq Restaurant & Cafe, Bethlehem
 period: Oct 2026 – Nov 2026
 live: https://bunduq.ps
-order: 1
+order: 2
 ---
 
 - Delivered a live bilingual (Arabic RTL / English) QR menu and website for a paying client, owning requirements, quote, design, development, deployment and owner training.
